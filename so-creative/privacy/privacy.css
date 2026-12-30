@@ -1,0 +1,5 @@
+.policy { max-width: 720px; }
+.policy h1 { margin: .2em 0 .6em; }
+.policy li { margin: .5em 0; }
+.policy ul.apps li { font-size: 1.15rem; }
+.policy a { text-decoration: underline; text-underline-offset: 3px; }
